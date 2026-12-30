@@ -229,6 +229,9 @@ gap:1.5rem;
 	line-height: 4rem;
     overflow-wrap: anywhere;
 }
+h2{
+	font-size: 3rem;
+}
     .HeroGrid{
 		display: grid;
         grid-template-columns: 1fr;
