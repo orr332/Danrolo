@@ -28,7 +28,7 @@
 	--CardColor: #F3F4F5;
 --HeadlineFont:  "Inter", sans-serif;
 	--HeaderMain:clamp(5em, 4em, 2em);
-	--SubHeader: 3.75rem;
+	--SubHeader: 3rem;
 	--CardHeader:1.25rem;
 }
 
@@ -232,7 +232,7 @@ gap:1.5rem;
     overflow-wrap: anywhere;
 }
 h2{
-	font-size: 1.75rem;
+	font-size: 1rem;
 }
     .HeroGrid{
 		display: grid;
