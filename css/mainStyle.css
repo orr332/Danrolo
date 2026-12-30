@@ -1,6 +1,6 @@
 @charset "UTF-8";
 /* CSS Document */
-@import url('https://fonts.googleapis.com/css2?family=Albert+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+/* @import url('https://fonts.googleapis.com/css2?family=Albert+Sans:ital,wght@0,100..900;1,100..900&display=swap'); */
 @import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
 
 
@@ -15,21 +15,21 @@
 	/* --LightGreyHighlight: #f4f2ee; */
  --box-shadow: 0 .2rem .6rem -.2rem rgba(33, 43, 54, .16);
 	--SitePadding: 4rem 5rem;
-	--CardsPadding:1.50rem;
+	--CardsPadding:1rem;
 	--border-radius: 1rem;
 	--image-border-radius: .5rem;
 	--HeroBannerWidth: 120rem;
 	--ContainerWidth: 90rem;
-	--Lineheight: 1.6;
+	--Lineheight: 1.6rem;
 	--SecondaryLineHeight: 5.5rem;
 	--main-color: #151515;
 	--secondary-color: #e9e9e9;
 	--LightGrey-color: #c9c9c9;
 	--CardColor: #F3F4F5;
---HeadlineFont:  "Albert Sans", sans-serif;
-	--HeaderMain:clamp(2rem, 6rem, 10rem);
-	--SubHeader: 3rem;
-	--CardHeader:1.75rem;
+--HeadlineFont:  "Inter", sans-serif;
+	--HeaderMain:clamp(6em, 4em, 2em);
+	--SubHeader: 4rem;
+	--CardHeader:1.5rem;
 }
 
 * {
@@ -57,7 +57,7 @@ p, p a, span{
   font-family:Arial, Helvetica, sans-serif;
   font-style: normal;
   font-weight: 400;
-  	font-size:1.25em;
+  	font-size:1rem;
 	line-height: var(--Lineheight);
 	color: #1F2937;
 }
@@ -82,7 +82,7 @@ html{
 h1 {
 	font-family: var(--HeadlineFont);
 	font-size: var(--HeaderMain);
-	font-weight: 700;
+	font-weight: 400;
 	letter-spacing: -.040em;
 }
 
@@ -92,7 +92,7 @@ h1 a:hover {
 h2{
 		font-family: var(--HeadlineFont);
     font-size: var(--SubHeader);
-	font-weight: 700;
+	font-weight: 400;
 	letter-spacing: -0.02em;
 }
 
@@ -162,15 +162,12 @@ nav ul li {
 }
 
 nav ul li a, .contactButton {
-		text-transform: uppercase;
     color: var(--main-color);
     font-family: var(--HeadlineFont);
-    letter-spacing: 0.02em;
-    font-size: 0.875rem;
+    font-size: 1rem;
     align-items: center;
     text-decoration: none;
     transition-duration: 0.5s;
-	font-weight: 500;
 }
 
 nav ul li a:hover{
@@ -201,7 +198,6 @@ nav ul li a:hover{
 	margin: 0;
 	padding: var(--SitePadding);
 	width: 100%;
-	max-width: var(--ContainerWidth);
 }
 
 .HeroGrid{
@@ -219,10 +215,7 @@ nav ul li a:hover{
 gap:1.5rem;
 }
 
-.HeroGrid h1 {
-	line-height: 5.75rem;
-    overflow-wrap: anywhere;
-}
+
 
 @media (max-width: 900px) {
 	.HeroBanner{
@@ -231,7 +224,11 @@ gap:1.5rem;
 		align-items: center;
 		height: auto;
 	}
-
+.HeroGrid h1 {
+	font-size: 3.5rem;
+	line-height: 4rem;
+    overflow-wrap: anywhere;
+}
     .HeroGrid{
 		display: grid;
         grid-template-columns: 1fr;
@@ -303,7 +300,6 @@ gap:1.5rem;
 	background-color: white;
 	border-radius: var(--border-radius); 
 	padding: var(--SitePadding);
-	max-width: var(--ContainerWidth);
 	width: 100%;
 	height:fit-content;
 	margin: 20px auto;
@@ -318,7 +314,6 @@ gap:1.5rem;
 			border-bottom: 1px solid var(--secondary-color);
 	width: 100%;
 	padding: var(--SitePadding);
-	max-width: var(--ContainerWidth);
 	background: #FFFFFF;
 	border-top: none;
   height: auto;
@@ -385,12 +380,13 @@ height: fit-content;
 }
 
 .Cards h1{
-	letter-spacing: -.01em;
+	letter-spacing: 0.01rem;
+	line-height: var(--Lineheight);
+	text-transform: uppercase;
 	font-family: var(--HeadlineFont);
     font-size: var(--CardHeader);
-	font-weight: 600;
+	font-weight: 500;
 	color: #000;
-	margin-bottom: 1rem;
 }
 .Cards h1 a{
 	color: var(--favBlue);
@@ -508,11 +504,10 @@ display: flex;
 .footerLinks  ul li a {
 	color: white;
     font-family: var(--HeadlineFont);
-    font-weight: 500;
-    letter-spacing: 0.02em;
+    letter-spacing: 0.05em;
     font-size: 0.875rem;
     align-items: center;
-    text-decoration: none;
+    text-decoration:none;
     transition-duration: 0.5s;
 }
 
