@@ -27,9 +27,9 @@
 	--LightGrey-color: #c9c9c9;
 	--CardColor: #F3F4F5;
 --HeadlineFont:  "Inter", sans-serif;
-	--HeaderMain:clamp(6em, 4em, 2em);
-	--SubHeader: 4rem;
-	--CardHeader:1.5rem;
+	--HeaderMain:clamp(5em, 4em, 2em);
+	--SubHeader: 3.75rem;
+	--CardHeader:1.25rem;
 }
 
 * {
@@ -82,8 +82,8 @@ html{
 h1 {
 	font-family: var(--HeadlineFont);
 	font-size: var(--HeaderMain);
-	font-weight: 400;
-	letter-spacing: -.040em;
+	font-weight: 800;
+	letter-spacing: -1px;
 }
 
 h1 a:hover {
@@ -92,8 +92,8 @@ h1 a:hover {
 h2{
 		font-family: var(--HeadlineFont);
     font-size: var(--SubHeader);
-	font-weight: 400;
-	letter-spacing: -0.02em;
+	font-weight: 800;
+	letter-spacing: -0.01em;
 }
 
 .scroll-margin-top{
@@ -383,11 +383,11 @@ height: fit-content;
 }
 
 .Cards h1{
-	letter-spacing: 0.01rem;
+	letter-spacing: -.01em;
 	text-transform: uppercase;
 	font-family: var(--HeadlineFont);
     font-size: var(--CardHeader);
-	font-weight: 500;
+	font-weight: 800;
 	color: #000;
 }
 .Cards h1 a{
