@@ -212,7 +212,7 @@ nav ul li a:hover{
 .innerHeroCopy{
 	display: flex;
 	flex-direction: column;
-gap:1rem;
+gap:1.5rem;
 }
 .innerHeroCopy h1{
 	line-height: 5rem;
