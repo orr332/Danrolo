@@ -24,7 +24,7 @@
 	--SecondaryLineHeight: 5.5rem;
 	--main-color: #151515;
 	--secondary-color: #e9e9e9;
-	--LightGrey-color: #575757;
+	--LightGrey-color: #cccccc;
 	--CardColor: #F3F4F5;
 --HeadlineFont:  "Inter", sans-serif;
 	--HeaderMain:clamp(5em, 4em, 2em);
@@ -260,8 +260,8 @@ h2{
 }
 .eyebrow{
 	margin-bottom: 1rem;
-    color: var(--LightGrey-color);
-    font-size: 1rem;
+    color: #383838;
+    font-size: 14px;
     letter-spacing: .02em;
 	text-transform: uppercase;
 }
@@ -387,7 +387,6 @@ height: fit-content;
 .Cards h1{
 	letter-spacing: .01em;
 	margin-bottom: .5rem;
-	text-transform: uppercase;
 	font-family: var(--HeadlineFont);
     font-size: var(--CardHeader);
 	font-weight: 800;
