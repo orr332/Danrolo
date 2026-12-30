@@ -384,7 +384,6 @@ height: fit-content;
 
 .Cards h1{
 	letter-spacing: 0.01rem;
-	line-height: var(--Lineheight);
 	text-transform: uppercase;
 	font-family: var(--HeadlineFont);
     font-size: var(--CardHeader);
