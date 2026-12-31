@@ -446,7 +446,6 @@ height: fit-content;
 
 .SiteFooter{
 	width: 100%;
-	max-width: var(--ContainerWidth);
     padding: var(--SitePadding) 1rem;
 		background: var(--main-color);
 	border-top: #cdcdcd 1px solid;
@@ -536,7 +535,6 @@ color:white;
 
 .CopyrightFooter{
 	width: 100%;
-	max-width: var(--ContainerWidth);
     padding: 1rem var(--SitePadding);
 		background: var(--favBlue);
 }
